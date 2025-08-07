@@ -50,7 +50,7 @@ dotnet run
 
 ## Requirements
 
-- .NET 6.0 or higher
+- .NET 9.0
 - C# compiler
 
 ## Student Information
