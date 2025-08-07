@@ -1,0 +1,14 @@
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\bin\Debug\net8.0\AbstractClassApp.exe
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\bin\Debug\net8.0\AbstractClassApp.deps.json
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\bin\Debug\net8.0\AbstractClassApp.runtimeconfig.json
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\bin\Debug\net8.0\AbstractClassApp.dll
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\bin\Debug\net8.0\AbstractClassApp.pdb
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\obj\Debug\net8.0\AbstractClassApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\obj\Debug\net8.0\AbstractClassApp.AssemblyInfoInputs.cache
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\obj\Debug\net8.0\AbstractClassApp.AssemblyInfo.cs
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\obj\Debug\net8.0\AbstractClassApp.csproj.CoreCompileInputs.cache
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\obj\Debug\net8.0\AbstractClassApp.dll
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\obj\Debug\net8.0\refint\AbstractClassApp.dll
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\obj\Debug\net8.0\AbstractClassApp.pdb
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\obj\Debug\net8.0\AbstractClassApp.genruntimeconfig.cache
+C:\Users\kwasi\OneDrive\Desktop\work\school work\dcit318-assignment2-11091069\AbstractClassApp\obj\Debug\net8.0\ref\AbstractClassApp.dll
